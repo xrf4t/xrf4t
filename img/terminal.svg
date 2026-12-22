@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="212" viewBox="0 0 860 212" role="img">
+  <defs>
+    <pattern id="dots-term" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#1f1f26" />
+    </pattern>
+    <style>
+      .sans { font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "SFMono-Regular", ui-monospace, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="858.5" height="210.5" rx="18" fill="#0e0e11" stroke="#26262e" stroke-width="1.5" />
+  <rect x="1" y="1" width="858" height="210" rx="17" fill="url(#dots-term)" />
+  
+  <circle cx="36" cy="30" r="5" fill="#ff5f56" />
+  <circle cx="54" cy="30" r="5" fill="#ffbd2e" />
+  <circle cx="72" cy="30" r="5" fill="#27c93f" />
+  <text x="96" y="34" class="mono" font-size="12" fill="#9ca3af">xrf4t@github:~$</text>
+  <text x="218" y="34" class="mono" font-size="12" font-weight="700" fill="#fff500">whoami</text>
+  <line x1="24" y1="48" x2="836" y2="48" stroke="#26262e" stroke-width="1" />
+  <text x="36" y="84" class="mono" font-size="13" fill="#fff500">role</text><text x="148" y="84" class="mono" font-size="13" fill="#6b7280">:</text><text x="168" y="84" class="mono" font-size="13" fill="#f4f4f5">AI-Powered Web Developer &amp; Business Automation Specialist</text><text x="36" y="110" class="mono" font-size="13" fill="#fff500">focus</text><text x="148" y="110" class="mono" font-size="13" fill="#6b7280">:</text><text x="168" y="110" class="mono" font-size="13" fill="#f4f4f5">modern websites, n8n/AI workflows &amp; AI motion content</text><text x="36" y="136" class="mono" font-size="13" fill="#fff500">location</text><text x="148" y="136" class="mono" font-size="13" fill="#6b7280">:</text><text x="168" y="136" class="mono" font-size="13" fill="#f4f4f5">Dhaka, Bangladesh (UTC+6)</text><text x="36" y="162" class="mono" font-size="13" fill="#fff500">featured</text><text x="148" y="162" class="mono" font-size="13" fill="#6b7280">:</text><text x="168" y="162" class="mono" font-size="13" fill="#f4f4f5">Portfolio · Khanjar (perfume brand site)</text><text x="36" y="188" class="mono" font-size="13" fill="#fff500">contact</text><text x="148" y="188" class="mono" font-size="13" fill="#6b7280">:</text><text x="168" y="188" class="mono" font-size="13" fill="#f4f4f5">irfathossain99@gmail.com · @xrf4t</text>
+
+</svg>

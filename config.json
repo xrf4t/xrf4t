@@ -1,0 +1,54 @@
+{
+  "username": "xrf4t",
+  "name": "Irfat",
+  "full_name": "Irfat Hossain Akib",
+  "location": "Dhaka, Bangladesh",
+  "role": "AI-Powered Web Developer & Business Automation",
+  "tagline": "I build modern AI-powered websites and automated workflows that save teams real time.",
+  "chips": [
+    "AI web dev",
+    "business automation",
+    "motion & UI"
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/xrf4t/",
+    "x": "https://x.com/xrf4t",
+    "email": "irfathossain99@gmail.com",
+    "portfolio": "https://github.com/xrf4t/Portfolio"
+  },
+  "theme": {
+    "bg": "#0e0e11",
+    "card": "#121216",
+    "border": "#26262e",
+    "dot": "#1f1f26",
+    "text": "#f4f4f5",
+    "muted": "#9ca3af",
+    "dim": "#6b7280",
+    "accent": "#fff500",
+    "accent_dim": "#3a3800",
+    "accent_mid": "#9a9400",
+    "accent_soft": "#d4cc00"
+  },
+  "terminal": [
+    {
+      "label": "role",
+      "value": "AI-Powered Web Developer & Business Automation Specialist"
+    },
+    {
+      "label": "focus",
+      "value": "modern websites, n8n/AI workflows & AI motion content"
+    },
+    {
+      "label": "location",
+      "value": "Dhaka, Bangladesh (UTC+6)"
+    },
+    {
+      "label": "featured",
+      "value": "Portfolio · Khanjar (perfume brand site)"
+    },
+    {
+      "label": "contact",
+      "value": "irfathossain99@gmail.com · @xrf4t"
+    }
+  ]
+}
